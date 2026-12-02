@@ -1,1 +1,0 @@
-# lyrgal.github.io
