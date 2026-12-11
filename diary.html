@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#101113">
+<title>A personal account</title>
+<style>
+  :root { color-scheme: dark; --paper: #101113; --ink: #dfdcd5; --muted: #a19d95; }
+  * { box-sizing: border-box; }
+  html { min-height: 100%; background: var(--paper); }
+  body { margin: 0; min-height: 100vh; color: var(--ink); font-family: Georgia, 'Times New Roman', serif; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+  .atmosphere { position: absolute; inset: 0 0 auto; height: 730px; pointer-events: none; overflow: hidden; background: radial-gradient(ellipse 250px 245px at 50% 25%, rgba(157,142,115,.105), transparent 100%), radial-gradient(ellipse 720px 560px at 50% 12%, #1a1b1d 0%, #101113 77%); }
+  .light { position: absolute; width: 2px; height: 2px; border-radius: 50%; top: 112px; left: calc(50% - 1px); background: #a49b88; box-shadow: 0 0 16px 4px rgba(193,172,126,.16), 0 0 70px 13px rgba(193,172,126,.07); }
+  main { position: relative; width: min(100% - 64px, 680px); margin: 0 auto; padding: 190px 0 150px; }
+  header { text-align: center; margin: 0 auto; max-width: 650px; }
+  h1 { font-weight: 400; font-size: clamp(29px, 4.3vw, 47px); line-height: 1.37; letter-spacing: -.034em; margin: 0; color: #eeeae2; text-wrap: balance; }
+  .opening { margin: 31px auto 0; max-width: 495px; color: #bcb7ad; font-size: clamp(18px, 2.5vw, 23px); line-height: 1.65; text-wrap: pretty; }
+  .pause { text-align: center; margin: 65px 0 61px; font-size: 22px; color: #8d887e; letter-spacing: .18em; line-height: 1; }
+  .narrative { font-size: clamp(18px, 2.3vw, 22px); line-height: 1.88; letter-spacing: .002em; max-width: 610px; margin: auto; }
+  .narrative p { margin: 0 0 1.55em; text-wrap: pretty; }
+  .narrative p:last-child { margin-bottom: 0; }
+  .ending { width: 34px; height: 1px; margin: 88px auto 0; background: #46433e; }
+  ::selection { background: #665e50; color: #fff; }
+  @media (max-width: 600px) { main { width: calc(100% - 48px); padding-top: 144px; padding-bottom: 95px; } .light { top: 78px; } .pause { margin: 50px 0 48px; } .opening { margin-top: 24px; } .narrative { line-height: 1.8; } .ending { margin-top: 64px; } }
+  @media print { :root { color-scheme: light; } html, body { background: #fff; color: #222; } .atmosphere, .ending { display: none; } main { padding: 20px 0; width: 100%; } h1, .opening, .pause { color: #222; } .pause { margin: 25px 0; } .narrative { font-size: 13pt; } }
+</style>
+</head>
+<body>
+<div class="atmosphere" aria-hidden="true"><div class="light"></div></div>
+<main aria-label="Personal narrative">
+  <header>
+    <h1>Kidnapping, bullying, injustice, and nonchalant people watching.</h1>
+    <p class="opening">It is dark everywhere, with only a tiny, feigned brightness in the middle.</p>
+  </header>
+  <div class="pause">…</div>
+  <section class="narrative" aria-label="Reflection">
+    <p>I believed in the ultimate kindness of every human, every being. As a result, I genuinely helped everyone from everywhere. However, they utilized my kindness and drained every last bit of it. I spent over a year trying to understand and forgive them, until I no longer knew who I was.</p>
+  </section>
+  <div class="pause">…</div>
+  <section class="narrative" aria-label="Recollection">
+    <p>For a long time, my mind forcibly blocked that off.</p>
+    <p>For well over a year, every time I forced myself to recall the details of the scene again and again, I had intense nightmares – something that made my whole body hot and shaky, and I would wake up to find my bed shaking. For over two years, I struggled to write it down. And I struggled through every moment with pain, torment, panic, fear, and helplessness.</p>
+  </section>
+  <div class="ending" aria-hidden="true"></div>
+</main>
+</body>
+</html>
